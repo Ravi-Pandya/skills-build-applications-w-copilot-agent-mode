@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest';
+eview the diff for validation rules and realistic relationships,import { describe, expect, it } from 'vitest';
 import { MongoMemoryServer } from 'mongodb-memory-server';
 import mongoose from 'mongoose';
 import { seed } from '../src/scripts/seed.js';
